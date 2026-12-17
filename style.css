@@ -427,6 +427,61 @@ nav {
 }
 
 /* ========================================
+   Reader Reviews
+======================================== */
+
+.reviews {
+
+    background: #EAE3D7;
+
+    color: #1B1B1B;
+
+    padding: 90px 0 100px;
+
+    text-align: center;
+
+}
+
+.reviews .section-container {
+
+    max-width: 760px;
+
+}
+
+.reviews h2 {
+
+    font-size: 2rem;
+
+    font-variant: small-caps;
+
+    letter-spacing: .25em;
+
+    font-weight: normal;
+
+    margin-bottom: 28px;
+
+}
+
+.reviews p {
+
+    font-size: 1.1rem;
+
+    line-height: 1.9;
+
+    color: #333;
+
+    margin-bottom: 32px;
+
+}
+
+.reviews .buy-button {
+
+    margin-top: 4px;
+
+}
+
+
+/* ========================================
    About
 ======================================== */
 
@@ -928,6 +983,26 @@ nav {
    
        padding: 30px 20px;
    
+   }
+
+   .reviews {
+
+       padding: 65px 20px 75px;
+
+   }
+
+   .reviews h2 {
+
+       letter-spacing: .15em;
+
+   }
+
+   .reviews p {
+
+       font-size: 1rem;
+
+       line-height: 1.8;
+
    }
 
    .google-form {
