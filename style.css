@@ -432,25 +432,21 @@ nav {
 
 .reviews {
 
-    background: #EAE3D7;
+    max-width: 760px;
 
-    color: #1B1B1B;
+    margin: 110px auto 0;
 
-    padding: 90px 0 100px;
+    padding: 70px 20px 0;
+
+    border-top: 1px solid rgba(245,241,232,.2);
 
     text-align: center;
 
 }
 
-.reviews .section-container {
-
-    max-width: 760px;
-
-}
-
 .reviews h2 {
 
-    font-size: 2rem;
+    font-size: 1.65rem;
 
     font-variant: small-caps;
 
@@ -458,19 +454,23 @@ nav {
 
     font-weight: normal;
 
+    color: #F5F1E8;
+
     margin-bottom: 28px;
 
 }
 
 .reviews p {
 
+    max-width: 700px;
+
+    margin: 0 auto 34px;
+
     font-size: 1.1rem;
 
     line-height: 1.9;
 
-    color: #333;
-
-    margin-bottom: 32px;
+    color: #D8D1C5;
 
 }
 
@@ -987,11 +987,15 @@ nav {
 
    .reviews {
 
-       padding: 65px 20px 75px;
+       margin-top: 80px;
+
+       padding: 50px 10px 0;
 
    }
 
    .reviews h2 {
+
+       font-size: 1.4rem;
 
        letter-spacing: .15em;
 
